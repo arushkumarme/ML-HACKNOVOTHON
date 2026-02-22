@@ -1,0 +1,304 @@
+{
+    "HbA1c": {
+        "unit": "%",
+        "normal_min": 4.0,
+        "normal_max": 5.6,
+        "borderline_max": 6.4,
+        "critical_high": 10.0,
+        "condition_if_high": "type_2_diabetes",
+        "condition_if_low": null
+    },
+    "Fasting Glucose": {
+        "unit": "mg/dL",
+        "normal_min": 70,
+        "normal_max": 99,
+        "borderline_max": 125,
+        "critical_high": 500,
+        "condition_if_high": "prediabetes",
+        "condition_if_low": "hypoglycemia"
+    },
+    "Postprandial Glucose": {
+        "unit": "mg/dL",
+        "normal_min": 70,
+        "normal_max": 140,
+        "borderline_max": 199,
+        "critical_high": 500,
+        "condition_if_high": "type_2_diabetes",
+        "condition_if_low": null
+    },
+    "LDL": {
+        "unit": "mg/dL",
+        "normal_min": 0,
+        "normal_max": 99,
+        "borderline_max": 159,
+        "critical_high": 190,
+        "condition_if_high": "high_cholesterol",
+        "condition_if_low": null
+    },
+    "HDL": {
+        "unit": "mg/dL",
+        "normal_min": 40,
+        "normal_max": 100,
+        "borderline_min": 35,
+        "critical_low": 20,
+        "condition_if_high": null,
+        "condition_if_low": "metabolic_syndrome"
+    },
+    "Total Cholesterol": {
+        "unit": "mg/dL",
+        "normal_min": 0,
+        "normal_max": 199,
+        "borderline_max": 239,
+        "critical_high": 300,
+        "condition_if_high": "high_cholesterol",
+        "condition_if_low": null
+    },
+    "Triglycerides": {
+        "unit": "mg/dL",
+        "normal_min": 0,
+        "normal_max": 149,
+        "borderline_max": 199,
+        "critical_high": 500,
+        "condition_if_high": "high_cholesterol",
+        "condition_if_low": null
+    },
+    "TSH": {
+        "unit": "mIU/L",
+        "normal_min": 0.4,
+        "normal_max": 4.0,
+        "borderline_max": 10.0,
+        "critical_high": 20.0,
+        "condition_if_high": "hypothyroidism",
+        "condition_if_low": "hyperthyroidism"
+    },
+    "T3": {
+        "unit": "ng/dL",
+        "normal_min": 80,
+        "normal_max": 200,
+        "borderline_max": null,
+        "critical_high": null,
+        "condition_if_high": "hyperthyroidism",
+        "condition_if_low": "hypothyroidism"
+    },
+    "T4": {
+        "unit": "ug/dL",
+        "normal_min": 4.5,
+        "normal_max": 12.0,
+        "borderline_max": null,
+        "critical_high": null,
+        "condition_if_high": "hyperthyroidism",
+        "condition_if_low": "hypothyroidism"
+    },
+    "Hemoglobin": {
+        "unit": "g/dL",
+        "normal_min": 12.0,
+        "normal_max": 17.5,
+        "borderline_min": 10.0,
+        "critical_low": 7.0,
+        "condition_if_high": "polycythemia",
+        "condition_if_low": "iron_deficiency_anemia"
+    },
+    "RBC": {
+        "unit": "M/uL",
+        "normal_min": 4.1,
+        "normal_max": 5.9,
+        "borderline_min": null,
+        "critical_low": 2.5,
+        "condition_if_high": "polycythemia",
+        "condition_if_low": "anemia"
+    },
+    "WBC": {
+        "unit": "K/uL",
+        "normal_min": 4.0,
+        "normal_max": 11.0,
+        "borderline_max": 15.0,
+        "critical_high": 50.0,
+        "condition_if_high": "infection",
+        "condition_if_low": "leukopenia"
+    },
+    "Platelet Count": {
+        "unit": "K/uL",
+        "normal_min": 150,
+        "normal_max": 450,
+        "borderline_min": 100,
+        "critical_low": 20,
+        "condition_if_high": "thrombocytosis",
+        "condition_if_low": "thrombocytopenia"
+    },
+    "Vitamin D": {
+        "unit": "ng/mL",
+        "normal_min": 30,
+        "normal_max": 100,
+        "borderline_min": 20,
+        "critical_low": 10,
+        "condition_if_high": "vitamin_d_toxicity",
+        "condition_if_low": "vitamin_d_deficiency"
+    },
+    "Vitamin B12": {
+        "unit": "pg/mL",
+        "normal_min": 200,
+        "normal_max": 900,
+        "borderline_min": 150,
+        "critical_low": 100,
+        "condition_if_high": null,
+        "condition_if_low": "vitamin_b12_deficiency"
+    },
+    "Ferritin": {
+        "unit": "ng/mL",
+        "normal_min": 12,
+        "normal_max": 300,
+        "borderline_min": 10,
+        "critical_low": 5,
+        "condition_if_high": "hemochromatosis",
+        "condition_if_low": "iron_deficiency_anemia"
+    },
+    "Serum Iron": {
+        "unit": "ug/dL",
+        "normal_min": 60,
+        "normal_max": 170,
+        "borderline_min": 40,
+        "critical_low": null,
+        "condition_if_high": "iron_overload",
+        "condition_if_low": "iron_deficiency_anemia"
+    },
+    "TIBC": {
+        "unit": "ug/dL",
+        "normal_min": 240,
+        "normal_max": 450,
+        "borderline_max": 500,
+        "critical_high": null,
+        "condition_if_high": "iron_deficiency_anemia",
+        "condition_if_low": null
+    },
+    "ALT": {
+        "unit": "U/L",
+        "normal_min": 7,
+        "normal_max": 55,
+        "borderline_max": 100,
+        "critical_high": 500,
+        "condition_if_high": "fatty_liver",
+        "condition_if_low": null
+    },
+    "AST": {
+        "unit": "U/L",
+        "normal_min": 8,
+        "normal_max": 48,
+        "borderline_max": 100,
+        "critical_high": 500,
+        "condition_if_high": "liver_enzyme_abnormalities",
+        "condition_if_low": null
+    },
+    "ALP": {
+        "unit": "U/L",
+        "normal_min": 40,
+        "normal_max": 129,
+        "borderline_max": 150,
+        "critical_high": null,
+        "condition_if_high": "liver_enzyme_abnormalities",
+        "condition_if_low": null
+    },
+    "Bilirubin": {
+        "unit": "mg/dL",
+        "normal_min": 0.1,
+        "normal_max": 1.2,
+        "borderline_max": 2.0,
+        "critical_high": 10.0,
+        "condition_if_high": "jaundice",
+        "condition_if_low": null
+    },
+    "Creatinine": {
+        "unit": "mg/dL",
+        "normal_min": 0.6,
+        "normal_max": 1.2,
+        "borderline_max": 1.5,
+        "critical_high": 10.0,
+        "condition_if_high": "chronic_kidney_disease",
+        "condition_if_low": null
+    },
+    "eGFR": {
+        "unit": "mL/min",
+        "normal_min": 90,
+        "normal_max": 200,
+        "borderline_min": 60,
+        "critical_low": 15,
+        "condition_if_high": null,
+        "condition_if_low": "chronic_kidney_disease"
+    },
+    "Urea": {
+        "unit": "mg/dL",
+        "normal_min": 7,
+        "normal_max": 20,
+        "borderline_max": 40,
+        "critical_high": 100,
+        "condition_if_high": "chronic_kidney_disease",
+        "condition_if_low": null
+    },
+    "Sodium": {
+        "unit": "mEq/L",
+        "normal_min": 135,
+        "normal_max": 145,
+        "borderline_max": 150,
+        "borderline_min": 130,
+        "critical_high": 160,
+        "critical_low": 120,
+        "condition_if_high": "hypernatremia",
+        "condition_if_low": "hyponatremia"
+    },
+    "Potassium": {
+        "unit": "mEq/L",
+        "normal_min": 3.5,
+        "normal_max": 5.2,
+        "borderline_max": 5.5,
+        "borderline_min": 3.0,
+        "critical_high": 6.5,
+        "critical_low": 2.5,
+        "condition_if_high": "hyperkalemia",
+        "condition_if_low": "hypokalemia"
+    },
+    "Calcium": {
+        "unit": "mg/dL",
+        "normal_min": 8.5,
+        "normal_max": 10.5,
+        "borderline_max": 11.0,
+        "critical_high": 13.0,
+        "critical_low": 6.5,
+        "condition_if_high": "hypercalcemia",
+        "condition_if_low": "hypocalcemia"
+    },
+    "Uric Acid": {
+        "unit": "mg/dL",
+        "normal_min": 3.5,
+        "normal_max": 7.2,
+        "borderline_max": 8.0,
+        "critical_high": 12.0,
+        "condition_if_high": "gout",
+        "condition_if_low": null
+    },
+    "CRP": {
+        "unit": "mg/L",
+        "normal_min": 0,
+        "normal_max": 3.0,
+        "borderline_max": 10.0,
+        "critical_high": 50.0,
+        "condition_if_high": "inflammatory_disorders",
+        "condition_if_low": null
+    },
+    "ESR": {
+        "unit": "mm/hr",
+        "normal_min": 0,
+        "normal_max": 20,
+        "borderline_max": 30,
+        "critical_high": 100,
+        "condition_if_high": "inflammatory_disorders",
+        "condition_if_low": null
+    },
+    "HBA1C": {
+        "unit": "%",
+        "normal_min": 4.0,
+        "normal_max": 5.6,
+        "borderline_max": 6.4,
+        "critical_high": 10.0,
+        "condition_if_high": "type_2_diabetes",
+        "condition_if_low": null
+    }
+}

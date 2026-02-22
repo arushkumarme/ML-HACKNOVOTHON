@@ -1,0 +1,202 @@
+[
+    {
+        "id": "chunk_001",
+        "condition_tag": "type_2_diabetes",
+        "source_name": "ICMR Guidelines 2023",
+        "source_url": "https://www.icmr.gov.in",
+        "content": "HbA1c of 6.5% or above on two separate tests confirms Type 2 Diabetes diagnosis per ICMR 2023 guidelines. Fasting plasma glucose of 126 mg/dL or above is also diagnostic.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_002",
+        "condition_tag": "type_2_diabetes",
+        "source_name": "ADA Guidelines 2024",
+        "source_url": "https://diabetes.org",
+        "content": "Postprandial plasma glucose >= 200 mg/dL during an oral glucose tolerance test indicates diabetes. Symptoms of hyperglycemia plus random blood glucose >= 200 mg/dL also confirms the diagnosis.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_003",
+        "condition_tag": "prediabetes",
+        "source_name": "WHO Report",
+        "source_url": "https://who.int",
+        "content": "Prediabetes is characterized by HbA1c levels between 5.7% and 6.4%, or fasting glucose between 100 mg/dL and 125 mg/dL. Lifestyle intervention is the primary recommendation.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_004",
+        "condition_tag": "prediabetes",
+        "source_name": "Clinical Practice Guidelines",
+        "source_url": "https://example.com/guidelines",
+        "content": "Patients with prediabetes have a high risk of progression to Type 2 diabetes. Weight loss of 5-7% and 150 minutes of moderate exercise per week are strongly advised.",
+        "evidence_strength": "Moderate"
+    },
+    {
+        "id": "chunk_005",
+        "condition_tag": "vitamin_d_deficiency",
+        "source_name": "Endocrine Society",
+        "source_url": "https://endocrine.org",
+        "content": "Vitamin D deficiency is defined as a 25(OH)D below 20 ng/mL, and insufficiency as 21-29 ng/mL. It may lead to osteomalacia, rickets, and increased risk of fractures.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_006",
+        "condition_tag": "vitamin_d_deficiency",
+        "source_name": "Nutrition Journal",
+        "source_url": "https://nutrition.org",
+        "content": "Low Vitamin D levels are associated with fatigue, muscle weakness, and bone pain. Supplementation using cholecalciferol (Vitamin D3) is recommended for correction.",
+        "evidence_strength": "Moderate"
+    },
+    {
+        "id": "chunk_007",
+        "condition_tag": "vitamin_b12_deficiency",
+        "source_name": "Hematology Guidelines",
+        "source_url": "https://hematology.org",
+        "content": "Vitamin B12 levels below 200 pg/mL indicate deficiency. This is often associated with macrocytic anemia, peripheral neuropathy, and cognitive changes.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_008",
+        "condition_tag": "vitamin_b12_deficiency",
+        "source_name": "Geriatrics Review",
+        "source_url": "https://geriatrics.org",
+        "content": "Vegetarians, vegans, and older adults are at higher risk for B12 deficiency due to dietary restrictions or malabsorption. Symptoms can be irreversible if untreated.",
+        "evidence_strength": "Moderate"
+    },
+    {
+        "id": "chunk_009",
+        "condition_tag": "iron_deficiency_anemia",
+        "source_name": "WHO Hematology",
+        "source_url": "https://who.int",
+        "content": "Iron deficiency anemia is characterized by low hemoglobin, low ferritin (<30 ng/mL), low serum iron, and high TIBC. It causes fatigue, pallor, and weakness.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_010",
+        "condition_tag": "iron_deficiency_anemia",
+        "source_name": "Clinical Hematology Journal",
+        "source_url": "https://example.com/hematology",
+        "content": "Ferritin is the most sensitive marker for iron deficiency. Oral iron supplements (e.g., ferrous sulfate) are the first-line treatment, often combined with Vitamin C for absorption.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_011",
+        "condition_tag": "hypothyroidism",
+        "source_name": "American Thyroid Association",
+        "source_url": "https://thyroid.org",
+        "content": "Hypothyroidism is diagnosed by an elevated TSH (typically >4.5 mIU/L) and low Free T4. Symptoms include fatigue, weight gain, cold intolerance, and dry skin.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_012",
+        "condition_tag": "hypothyroidism",
+        "source_name": "Endocrinology Guidelines",
+        "source_url": "https://endocrine.org",
+        "content": "Subclinical hypothyroidism presents with mildly elevated TSH but normal Free T4. Treatment is considered if TSH > 10 mIU/L or if symptomatic/pregnant.",
+        "evidence_strength": "Moderate"
+    },
+    {
+        "id": "chunk_013",
+        "condition_tag": "hyperthyroidism",
+        "source_name": "American Thyroid Association",
+        "source_url": "https://thyroid.org",
+        "content": "Hyperthyroidism shows suppressed TSH (<0.4 mIU/L) and elevated Free T4 or T3. Symptoms are weight loss, rapid heart rate, tremors, and heat intolerance.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_014",
+        "condition_tag": "high_cholesterol",
+        "source_name": "ACC/AHA Guidelines",
+        "source_url": "https://heart.org",
+        "content": "Elevated LDL cholesterol (>130 mg/dL) is a major risk factor for atherosclerotic cardiovascular disease. Lifestyle modifications and statins are primary interventions.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_015",
+        "condition_tag": "high_cholesterol",
+        "source_name": "Cardiology Today",
+        "source_url": "https://cardiologytoday.com",
+        "content": "Low HDL cholesterol (<40 mg/dL in men, <50 mg/dL in women) and high triglycerides (>150 mg/dL) contribute to dyslipidemia and increased cardiovascular risk.",
+        "evidence_strength": "Moderate"
+    },
+    {
+        "id": "chunk_016",
+        "condition_tag": "fatty_liver",
+        "source_name": "Hepatology Guidelines",
+        "source_url": "https://aasld.org",
+        "content": "Non-alcoholic fatty liver disease (NAFLD) is often indicated by elevated ALT and AST levels, usually with an ALT > AST ratio. It is closely linked to metabolic syndrome.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_017",
+        "condition_tag": "fatty_liver",
+        "source_url": "https://example.com/liver",
+        "source_name": "Liver Health Journal",
+        "content": "Weight loss of 7-10% is the most effective intervention for reducing hepatic steatosis and improving liver enzyme profiles in NAFLD patients.",
+        "evidence_strength": "Moderate"
+    },
+    {
+        "id": "chunk_018",
+        "condition_tag": "chronic_kidney_disease",
+        "source_name": "KDIGO Guidelines",
+        "source_url": "https://kdigo.org",
+        "content": "CKD is defined by abnormalities of kidney structure or an eGFR <60 mL/min/1.73m2 for >3 months. Elevated serum creatinine is a primary indicator.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_019",
+        "condition_tag": "chronic_kidney_disease",
+        "source_name": "Nephrology Review",
+        "source_url": "https://nephrology.org",
+        "content": "Uncontrolled hypertension and diabetes are the leading causes of CKD. Management focuses on blood pressure control and avoiding nephrotoxic medications.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_020",
+        "condition_tag": "metabolic_syndrome",
+        "source_name": "IDF Guidelines",
+        "source_url": "https://idf.org",
+        "content": "Metabolic syndrome involves central obesity, elevated triglycerides, reduced HDL, high blood pressure, and elevated fasting glucose. It dramatically increases cardiovascular and diabetes risk.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_021",
+        "condition_tag": "inflammatory_disorders",
+        "source_name": "Rheumatology Association",
+        "source_url": "https://rheumatology.org",
+        "content": "Elevated C-Reactive Protein (CRP) and Erythrocyte Sedimentation Rate (ESR) are non-specific markers of systemic inflammation, commonly seen in infections or autoimmune diseases.",
+        "evidence_strength": "Moderate"
+    },
+    {
+        "id": "chunk_022",
+        "condition_tag": "inflammatory_disorders",
+        "source_name": "Clinical Immunology",
+        "source_url": "https://immunology.org",
+        "content": "Persistent high-sensitivity CRP (hs-CRP) >3 mg/L indicates a high risk of future cardiovascular events even if cholesterol levels are normal.",
+        "evidence_strength": "Moderate"
+    },
+    {
+        "id": "chunk_023",
+        "condition_tag": "electrolyte_imbalance",
+        "source_name": "Internal Medicine Guidelines",
+        "source_url": "https://im.org",
+        "content": "Potassium imbalances (hypokalemia <3.5 mEq/L or hyperkalemia >5.0 mEq/L) can cause life-threatening cardiac arrhythmias and require rapid medical evaluation.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_024",
+        "condition_tag": "coronary_risk_indicators",
+        "source_name": "AHA Guidelines",
+        "source_url": "https://heart.org",
+        "content": "A high Total Cholesterol to HDL ratio (>5) is a significant predictor of ischemic heart disease. Reducing this ratio through diet and exercise is cardioprotective.",
+        "evidence_strength": "Strong"
+    },
+    {
+        "id": "chunk_025",
+        "condition_tag": "liver_enzyme_abnormalities",
+        "source_name": "Gastroenterology Core",
+        "source_url": "https://gastro.org",
+        "content": "An isolated elevation of Alkaline Phosphatase (ALP) may indicate biliary obstruction or bone disease. GGT can help differentiate liver from bone sources.",
+        "evidence_strength": "Strong"
+    }
+]
